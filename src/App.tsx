@@ -758,10 +758,10 @@ export default function App() {
         <footer className="h-10 bg-white border-t border-slate-200 px-6 flex items-center justify-between text-[10px] text-slate-400 uppercase font-bold tracking-widest bg-white/80 backdrop-blur-sm z-20">
           <div>&copy; 2026 Projeto Report Maps - TCC Desenvolvimento de Sistemas</div>
           <div className="flex gap-4 items-center">
-            <span>Versão 1.0.2-beta</span>
+            
             <div className="flex items-center gap-2">
               <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse shadow-[0_0_8px_rgba(34,197,94,0.5)]"></span>
-              <span className="text-slate-500">Sistema Operacional</span>
+              <span className="text-slate-500">João Pedro Grassi, Lucas Ryan e Yuri Dragoni</span>
             </div>
           </div>
         </footer>
